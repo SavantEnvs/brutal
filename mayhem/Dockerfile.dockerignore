@@ -1,0 +1,3 @@
+# Keep .git (the image must carry the history); drop host build output, which build.sh recreates.
+bin/
+.cache/

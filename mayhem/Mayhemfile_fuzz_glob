@@ -1,0 +1,10 @@
+project: savantenvs/brutal
+target: fuzz_glob
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_glob/testsuite
+
+cmds:
+  - cmd: /mayhem/bin/mayhem-fuzz/fuzz_glob
+    libfuzzer: true
+    timeout: 10

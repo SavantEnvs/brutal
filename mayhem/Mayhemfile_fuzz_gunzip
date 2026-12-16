@@ -1,0 +1,10 @@
+project: savantenvs/brutal
+target: fuzz_gunzip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gunzip/testsuite
+
+cmds:
+  - cmd: /mayhem/bin/mayhem-fuzz/fuzz_gunzip
+    libfuzzer: true
+    timeout: 10

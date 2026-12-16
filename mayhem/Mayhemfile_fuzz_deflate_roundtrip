@@ -1,0 +1,10 @@
+project: savantenvs/brutal
+target: fuzz_deflate_roundtrip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_deflate_roundtrip/testsuite
+
+cmds:
+  - cmd: /mayhem/bin/mayhem-fuzz/fuzz_deflate_roundtrip
+    libfuzzer: true
+    timeout: 10

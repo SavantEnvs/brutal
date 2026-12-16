@@ -1,0 +1,10 @@
+project: savantenvs/brutal
+target: fuzz_ssfn2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ssfn2/testsuite
+
+cmds:
+  - cmd: /mayhem/bin/mayhem-fuzz/fuzz_ssfn2
+    libfuzzer: true
+    timeout: 10
